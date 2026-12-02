@@ -3,59 +3,59 @@ Description: DataSunrise Database and Data Security - Network Load Balancer univ
 Mappings:
   RegionMap:
     eu-central-1:
-      AMI: ami-0dc4bfff0dbce8778
+      AMI: ami-0c56c999a93f1aa09
     ap-south-2:
-      AMI: ami-06f79f6569516f408
+      AMI: ami-0edcf75d8441f2d67
     ap-south-1:
-      AMI: ami-09f1a1706cb44e35b
+      AMI: ami-0da96d6216159d946
     eu-south-1:
-      AMI: ami-067d2a9b389cf0858
+      AMI: ami-01dc246eb1a5b0184
     eu-south-2:
-      AMI: ami-01774ca28e1472b1b
+      AMI: ami-02acb6f022de9c3b5
     il-central-1:
-      AMI: ami-0f29a5bc16adf43bb
+      AMI: ami-0bb16f045b6343094
     ca-central-1:
-      AMI: ami-06085320368266730
+      AMI: ami-03c5bd87989fcfc85
     eu-central-2:
-      AMI: ami-098622d6289a96735
+      AMI: ami-0067691c405d2867c
     us-west-1:
-      AMI: ami-08173d592bc3eda5e
+      AMI: ami-02402f1c012f75322
     us-west-2:
-      AMI: ami-0d80b1eed9b96bf29
+      AMI: ami-025cb96fbff154dd3
     af-south-1:
-      AMI: ami-0559113de8cc64bb6
+      AMI: ami-053d004bb39d94baf
     eu-north-1:
-      AMI: ami-02ed67cf042fe9483
+      AMI: ami-04565fbdac59d679e
     eu-west-3:
-      AMI: ami-0ae80375dc623be11
+      AMI: ami-0734304aa9283494a
     eu-west-2:
-      AMI: ami-009f1d1c2c185e242
+      AMI: ami-0289d72f4b06e143f
     eu-west-1:
-      AMI: ami-0f7406dd05e3e57ca
+      AMI: ami-04582cebc39ae9a67
     ap-northeast-3:
-      AMI: ami-0e7799a812a3d50f3
+      AMI: ami-01734c49675b4d9c6
     ap-northeast-2:
-      AMI: ami-04700440e54d53556
+      AMI: ami-0dcb0b78f76f739c5
     ap-northeast-1:
-      AMI: ami-0a25dc36eb3f10415
+      AMI: ami-01faa4edde76b5831
     sa-east-1:
-      AMI: ami-0bc6e5d6fa7b8f17a
+      AMI: ami-096243ca6a91778b0
     ap-east-1:
-      AMI: ami-0822074f93b6547a7
+      AMI: ami-076f6162e0c91a894
     ca-west-1:
-      AMI: ami-063e3e5357f532cbd
+      AMI: ami-0586ea129194dcbf8
     ap-southeast-1:
-      AMI: ami-05ef70029c1d02ddd
+      AMI: ami-09cd9ed1e2dae339c
     ap-southeast-2:
-      AMI: ami-0c00af169fa6fee51
+      AMI: ami-05b10fd2f2c4afc21
     ap-southeast-3:
-      AMI: ami-061aafec82de78681
+      AMI: ami-0092dd0594544f56c
     ap-southeast-4:
-      AMI: ami-0f251a55711908149
+      AMI: ami-04b21790db3c3fa7e
     us-east-1:
-      AMI: ami-0411dee3aa9d2ccfc
+      AMI: ami-0152a2e3b97583a59
     us-east-2:
-      AMI: ami-0017589a15080f352
+      AMI: ami-0e98ed8cc1b0b99c5
   Consts:
     V1:
       CARProductCode: 88q6e9h0zcpo4hpvxrxtlglgd
